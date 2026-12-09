@@ -44,7 +44,7 @@ window.KDDINextsetLib = {
   
   formatNumber(value) {
     return Number(value || 0).toLocaleString('id-ID');
-  }
+  },
   
   parseNumber(value) {
     return Number(
@@ -52,11 +52,11 @@ window.KDDINextsetLib = {
         .replace(/\./g, '')
         .replace(/,/g, '')
     ) || 0;
-  }
+  },
   
   uid() {
     return Math.random()
       .toString(36)
       .substring(2, 8);
-  }
+  },
 };
